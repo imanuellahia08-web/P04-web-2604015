@@ -1,4 +1,4 @@
-* { box-sizing: border-box; } 
+* { box-sizing: border-box; }
  
 html { scroll-behavior: smooth; } 
  
@@ -125,6 +125,27 @@ figure {
 figcaption {
   margin-top: 8px;
   font-size: 0.9rem;
+}
+
+.status {
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid currentColor;
+  margin-top: 1rem;
+}
+
+.status.neutral {
+  opacity: 0.85;
+}
+
+.status.success {
+  font-weight: 700;
+  color: #86efac;
+}
+
+.status.error {
+  font-weight: 700;
+  color: #fca5a5;
 }
 
 @media (max-width: 400px) {
