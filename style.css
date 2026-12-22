@@ -162,11 +162,27 @@ figcaption {
 
 #registrationForm button,
 #registrationList button {
-  padding: 0.45rem 0.85rem;
-  border-radius: 6px;
+  padding: 0.65rem 1.4rem;
+  border-radius: 999px;
   border: none;
-  cursor: pointer;
+  background: #04c8f9;
+  color: #17365d;
+  font-size: 0.95rem;
   font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+
+#registrationForm button:hover,
+#registrationList button:hover {
+  background: #38d6ff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(4, 200, 249, 0.35);
+}
+
+#registrationForm button:active,
+#registrationList button:active {
+  transform: translateY(0);
 }
 
 #registrationList {
@@ -192,6 +208,61 @@ figcaption {
   margin-top: 1rem;
   font-weight: 700;
 }
+
+#mentorSection.card {
+  margin-top: 24px;
+}
+
+.mentor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.mentor-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  border: 1px solid rgba(217, 226, 236, 0.7);
+  border-radius: 12px;
+  padding: 1.25rem;
+  overflow-wrap: anywhere;
+}
+
+.mentor-card h3 {
+  margin: 0 0 0.25rem;
+}
+
+.mentor-card p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+#reloadMentors {
+  padding: 0.65rem 1.4rem;
+  border-radius: 999px;
+  border: none;
+  background: #04c8f9;
+  color: #17365d;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+
+#reloadMentors:hover {
+  background: #38d6ff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(4, 200, 249, 0.35);
+}
+
+#reloadMentors:active {
+  transform: translateY(0);
+}
+
+.status-error { color: #fca5a5; font-weight: 700; }
+.status-success { color: #86efac; font-weight: 700; }
 
 @media (max-width: 400px) {
   h1 {
