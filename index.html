@@ -69,24 +69,24 @@
       <button id="checkSeatBtn" type="button">Cek Sisa Kursi</button>
     </section>-->
     <section id="registration" class="card registration-card" aria-labelledby="registrationTitle">
-  <h2 id="registrationTitle">Cek Ketersediaan Kursi</h2> 
- 
-  <form id="seatForm"> 
-    <label for="seatRequest">Jumlah kursi yang dibutuhkan</label> 
-    <input 
-      id="seatRequest" 
-      name="seatRequest" 
-      type="number" 
-      min="1" 
-      step="1" 
-      required 
-    > 
-    <button type="submit">Cek Kursi</button> 
-  </form> 
- 
-  <p id="seatMessage" class="status neutral" aria-live="polite"> 
-    Masukkan jumlah kursi lalu tekan Cek Kursi. 
-  </p> 
+  <h2 id="registrationTitle">Daftar Registrasi Peserta</h2>
+
+  <form id="registrationForm">
+    <label for="participantName">Nama peserta</label>
+    <input id="participantName" name="participantName" type="text" required maxlength="60" placeholder="Contoh: Alya">
+
+    <label for="seatRequest">Jumlah kursi</label>
+    <input id="seatRequest" name="seatRequest" type="number" min="1" step="1" required>
+
+    <button type="submit">Simpan Registrasi</button>
+  </form>
+
+  <p id="seatMessage" class="status neutral" aria-live="polite">
+    Isi nama peserta dan jumlah kursi lalu tekan Simpan Registrasi.
+  </p>
+
+  <p id="registrationSummary">0 registrasi • 0/40 kursi terpakai • sisa 40</p>
+  <ul id="registrationList"></ul>
 </section>
     </div>
   </main> 

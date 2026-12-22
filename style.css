@@ -148,6 +148,51 @@ figcaption {
   color: #fca5a5;
 }
 
+#registrationForm {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+#registrationForm input {
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+}
+
+#registrationForm button,
+#registrationList button {
+  padding: 0.45rem 0.85rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+#registrationList {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+#registrationList li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 8px;
+}
+
+#registrationSummary {
+  margin-top: 1rem;
+  font-weight: 700;
+}
+
 @media (max-width: 400px) {
   h1 {
     font-size: 1.5rem;
